@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BLOG "SOP" — Blog Engine Guide</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">BLOG <span class="nav-logo-accent">"SOP"</span></a>
+      <div class="nav-actions">
+        <a href="#telegram" class="nav-link">Telegram Bot</a>
+        <a href="#website" class="nav-link">Website</a>
+        <a href="http://72.61.228.9:9010/" target="_blank" class="btn btn-primary btn-sm">Open Website &rarr;</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-dots"></div>
+    <div class="container hero-inner">
+      <div class="hero-content fade-in">
+        <div class="hero-meta">
+          <span class="meta-chip">V1.0 SOP</span>
+          <span class="meta-chip">Multi-Platform</span>
+        </div>
+        <h1 class="hero-title">AI Blog Engine</h1>
+        <p class="hero-subtitle">
+          Create and publish blogs in minutes — using the Website or Telegram Bot.
+          No login required. Publish across three platforms instantly.
+        </p>
+        <div class="hero-ctas">
+          <a href="http://72.61.228.9:9010/" target="_blank" class="btn btn-primary btn-lg">Open Website &rarr;</a>
+          <a href="https://t.me/blogsottobon_bot" target="_blank" class="btn btn-outline btn-lg">Telegram Bot &rarr;</a>
+        </div>
+      </div>
+      <div class="hero-visual fade-in fade-in-delay">
+        <div class="browser-mockup">
+          <div class="browser-bar">
+            <span class="dot dot-red"></span>
+            <span class="dot dot-yellow"></span>
+            <span class="dot dot-green"></span>
+            <div class="browser-url">72.61.228.9:9010</div>
+          </div>
+          <div class="browser-content">
+            <img src="images/website-screenshot.png" alt="Blog Engine Website UI" class="browser-img" id="website-img"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'" />
+            <div class="browser-placeholder" style="display:none;">
+              <div class="placeholder-icon">🌐</div>
+              <div class="placeholder-title">Blog Engine Website</div>
+              <div class="placeholder-line"></div>
+              <div class="placeholder-line short"></div>
+              <div class="placeholder-chips">
+                <span class="p-chip">Course Platform</span>
+                <span class="p-chip active">Janmasethu</span>
+                <span class="p-chip">Jobs Page</span>
+              </div>
+              <div class="placeholder-bar"></div>
+              <div class="placeholder-cards">
+                <div class="p-card">Draft 1</div>
+                <div class="p-card">Draft 2</div>
+                <div class="p-card">Draft 3</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== OVERVIEW BENTO ========== -->
+  <section class="overview" id="overview">
+    <div class="container">
+      <div class="section-label fade-in">OVERVIEW</div>
+      <h2 class="section-title fade-in">What is the Blog Engine?</h2>
+      <p class="section-subtitle fade-in">
+        The AI Blog Engine lets your team create and publish content across three platforms<br />
+        through two access methods — a web interface and a Telegram bot.
+      </p>
+      <div class="bento-grid fade-in">
+        <div class="bento-card bento-accent">
+          <div class="bento-label">ACCESS METHODS</div>
+          <div class="bento-title">Hybrid Workflow</div>
+          <div class="bento-desc">Web for full control, Bot for quick publishing.</div>
+          <div class="bento-tags">
+            <span class="b-tag">Website UI</span>
+            <span class="b-tag">Telegram Bot</span>
+          </div>
+        </div>
+        <div class="bento-card">
+          <div class="bento-label">PLATFORMS</div>
+          <div class="bento-title">Multi-Destination</div>
+          <div class="platform-list">
+            <div class="platform-item"><span class="platform-dot dot-blue"></span> Course Platform</div>
+            <div class="platform-item"><span class="platform-dot dot-green"></span> Janmasethu</div>
+            <div class="platform-item"><span class="platform-dot dot-orange"></span> Jobs Page</div>
+          </div>
+        </div>
+        <div class="bento-card">
+          <div class="bento-label">INPUT TYPES</div>
+          <div class="bento-title">Smarter Generation</div>
+          <div class="bento-desc">Generate blogs from topics or raw URLs.</div>
+          <div class="input-types">
+            <div class="input-type">Topic-based generation</div>
+            <div class="input-type">URL content scraper</div>
+          </div>
+        </div>
+        <div class="bento-card bento-wide">
+          <div class="bento-label">PIPELINE</div>
+          <div class="bento-title">Automatic Workflow</div>
+          <div class="pipeline">
+            <div class="pipeline-step">
+              <div class="pip-num">1</div>
+              <div class="pip-label">Input</div>
+            </div>
+            <div class="pip-arrow">&rarr;</div>
+            <div class="pipeline-step">
+              <div class="pip-num">2</div>
+              <div class="pip-label">Draft</div>
+            </div>
+            <div class="pip-arrow">&rarr;</div>
+            <div class="pipeline-step">
+              <div class="pip-num">3</div>
+              <div class="pip-label">Edit</div>
+            </div>
+            <div class="pip-arrow">&rarr;</div>
+            <div class="pipeline-step active-step">
+              <div class="pip-num">4</div>
+              <div class="pip-label">Live</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ACCESS SECTION ========== -->
+  <section class="access-section" id="access">
+    <div class="container">
+      <div class="section-label fade-in">ACCESS</div>
+      <h2 class="section-title fade-in">How to Access</h2>
+      <div class="access-cards fade-in">
+        <div class="access-card">
+          <div class="access-method">Website</div>
+          <div class="access-desc">Direct browser access. No installation.</div>
+          <a href="http://72.61.228.9:9010/" target="_blank" class="access-link">72.61.228.9:9010 &rarr;</a>
+        </div>
+        <div class="access-divider">
+          <span>or</span>
+        </div>
+        <div class="access-card">
+          <div class="access-method">Telegram Bot</div>
+          <div class="access-desc">Quick access. No login required.</div>
+          <a href="https://t.me/blogsottobon_bot" target="_blank" class="access-link">@blogsottobon_bot &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TELEGRAM BOT PROCESS ========== -->
+  <section class="process-section process-dark" id="telegram">
+    <div class="container process-inner">
+      <div class="process-content fade-in">
+        <span class="badge badge-purple">TELEGRAM BOT</span>
+        <h2 class="process-title">Publish via Telegram Bot</h2>
+        <p class="process-subtitle">
+          No login required. Start the bot and publish in minutes — directly from your phone or desktop.
+        </p>
+        <div class="steps-list">
+          <div class="step-item">
+            <div class="step-num">1</div>
+            <div class="step-body">
+              <div class="step-title">Start the Bot</div>
+              <div class="step-desc">Search <strong>@blogsottobon_bot</strong> on Telegram. Open it and type
+                <code>/start</code> or click the Start button.
+              </div>
+            </div>
+          </div>
+          <div class="step-item">
+            <div class="step-num">2</div>
+            <div class="step-body">
+              <div class="step-title">Select a Platform</div>
+              <div class="step-desc">Choose from <strong>Course Platform</strong>, <strong>Janmasethu</strong>, or
+                <strong>Jobs Page</strong> using the inline keyboard buttons.
+              </div>
+            </div>
+          </div>
+          <div class="step-item">
+            <div class="step-num">3</div>
+            <div class="step-body">
+              <div class="step-title">Enter Topic or URL</div>
+              <div class="step-desc">Type a blog topic (e.g., <em>"Machine Learning for Beginners"</em>) or paste a URL
+                for the bot to scrape.</div>
+            </div>
+          </div>
+          <div class="step-item">
+            <div class="step-num">4</div>
+            <div class="step-body">
+              <div class="step-title">Bot Generates 5 Versions</div>
+              <div class="step-desc">The AI creates <strong>5 different blog drafts</strong>. Each version has a unique
+                angle and structure.</div>
+            </div>
+          </div>
+          <div class="step-item">
+            <div class="step-num">5</div>
+            <div class="step-body">
+              <div class="step-title">Select & Edit</div>
+              <div class="step-desc">Pick your preferred version. Edit the <strong>title</strong>,
+                <strong>content</strong>, and <strong>hashtags</strong> as needed.
+              </div>
+            </div>
+          </div>
+          <div class="step-item">
+            <div class="step-num">6</div>
+            <div class="step-body">
+              <div class="step-title">Click Publish</div>
+              <div class="step-desc">Press the <strong>Publish</strong> button to send your blog live on the selected
+                platform.</div>
+            </div>
+          </div>
+          <div class="step-item step-success">
+            <div class="step-num success-num">✓</div>
+            <div class="step-body">
+              <div class="step-title">Blog Published!</div>
+              <div class="step-desc">Your blog is now live on the website under the selected platform. Verify it at <a
+                  href="http://72.61.228.9:9010/" target="_blank">72.61.228.9:9010</a>.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="process-visual fade-in fade-in-delay">
+        <div class="phone-mockup">
+          <div class="phone-notch"></div>
+          <div class="phone-screen">
+            <img src="images/telegram-screenshot.png" alt="Telegram Bot Chat" class="phone-img" id="telegram-img"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'" />
+            <div class="phone-placeholder" style="display:none;">
+              <div class="tg-header">
+                <div class="tg-avatar">🤖</div>
+                <div class="tg-name">@blogsottobon_bot</div>
+              </div>
+              <div class="tg-messages">
+                <div class="tg-msg bot-msg">👋 Welcome! Select a platform:</div>
+                <div class="tg-buttons">
+                  <div class="tg-btn">Course Platform</div>
+                  <div class="tg-btn tg-btn-active">Janmasethu</div>
+                  <div class="tg-btn">Jobs Page</div>
+                </div>
+                <div class="tg-msg user-msg">Machine Learning</div>
+                <div class="tg-msg bot-msg">✅ Generating 5 blog versions...</div>
+                <div class="tg-msg bot-msg small">1. ML for Beginners: A Complete Guide
+                  2. Top 10 ML Algorithms
+                  3. Getting Started with ML
+                  ...</div>
+                <div class="tg-msg bot-msg">Select a version to edit & publish ↓</div>
+                <div class="tg-buttons">
+                  <div class="tg-btn tg-btn-publish">📤 Publish</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== WEBSITE PROCESS ========== -->
+  <section class="process-section process-light" id="website">
+    <div class="container process-inner process-inner-reversed">
+      <div class="process-visual fade-in">
+        <div class="browser-mockup browser-mockup-lg">
+          <div class="browser-bar">
+            <span class="dot dot-red"></span>
+            <span class="dot dot-yellow"></span>
+            <span class="dot dot-green"></span>
+            <div class="browser-url">72.61.228.9:9010</div>
+          </div>
+          <div class="browser-content">
+            <img src="images/website-process-screenshot.png" alt="Blog Engine Website" class="browser-img"
+              id="website-process-img"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'" />
+            <div class="web-placeholder" style="display:none;">
+              <div class="web-sidebar">
+                <div class="web-sidebar-item active-sidebar">📖 Course Platform</div>
+                <div class="web-sidebar-item">🌱 Janmasethu</div>
+                <div class="web-sidebar-item">💼 Jobs Page</div>
+              </div>
+              <div class="web-main">
+                <div class="web-search">
+                  <div class="web-search-icon">🔍</div>
+                  <div class="web-search-placeholder">Enter topic or URL...</div>
+                </div>
+                <div class="web-filter-row">
+                  <span class="web-filter active-filter">All</span>
+                  <span class="web-filter">Recent</span>
+                  <span class="web-filter">Popular</span>
+                </div>
+                <div class="web-cards">
+                  <div class="web-card">
+                    <div class="web-card-title">Draft 1 — Full Guide</div>
+                    <div class="web-card-desc">Machine Learning for Beginners...</div>
+                    <div class="web-card-actions">
+                      <span class="web-tag">ML</span>
+                      <span class="web-publish-btn">Publish</span>
+                    </div>
+                  </div>
+                  <div class="web-card web-card-active">
+                    <div class="web-card-title">Draft 2 — Quick Tips</div>
+                    <div class="web-card-desc">Top 10 ML Algorithms explained...</div>
+                    <div class="web-card-actions">
+                      <span class="web-tag">ML</span>
+                      <span class="web-publish-btn">Publish</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="process-content fade-in fade-in-delay">
+        <span class="badge badge-blue">WEBSITE</span>
+        <h2 class="process-title">Publish via Website</h2>
+        <p class="process-subtitle">
+          Full featured web interface. Best for desktop workflows.
+        </p>
+        <div class="steps-list">
+          <div class="step-item">
+            <div class="step-num step-num-blue">1</div>
+            <div class="step-body">
+              <div class="step-title">Open the Website</div>
+              <div class="step-desc">Navigate to <a href="http://72.61.228.9:9010/"
+                  target="_blank"><strong>72.61.228.9:9010</strong></a> in your browser.</div>
+            </div>
+          </div>
+          <div class="step-item">
+            <div class="step-num step-num-blue">2</div>
+            <div class="step-body">
+              <div class="step-title">Select a Platform</div>
+              <div class="step-desc">Choose <strong>Course Platform</strong>, <strong>Janmasethu</strong>, or
+                <strong>Jobs Page</strong> from the sidebar or dropdown.
+              </div>
+            </div>
+          </div>
+          <div class="step-item">
+            <div class="step-num step-num-blue">3</div>
+            <div class="step-body">
+              <div class="step-title">Apply Filters (Optional)</div>
+              <div class="step-desc">Use the filter options to sort by date, category, or content type if needed.</div>
+            </div>
+          </div>
+          <div class="step-item">
+            <div class="step-num step-num-blue">4</div>
+            <div class="step-body">
+              <div class="step-title">Enter Topic or URL</div>
+              <div class="step-desc">Type your blog topic in the input field or paste a URL to auto-scrape its content.
+              </div>
+            </div>
+          </div>
+          <div class="step-item">
+            <div class="step-num step-num-blue">5</div>
+            <div class="step-body">
+              <div class="step-title">Generate Blog Options</div>
+              <div class="step-desc">Click <strong>Generate</strong> — the AI creates multiple blog drafts for you to
+                choose from.</div>
+            </div>
+          </div>
+          <div class="step-item">
+            <div class="step-num step-num-blue">6</div>
+            <div class="step-body">
+              <div class="step-title">Edit Selected Blog</div>
+              <div class="step-desc">Click your preferred draft and edit the <strong>title</strong>,
+                <strong>body</strong>, and <strong>hashtags</strong> as needed.
+              </div>
+            </div>
+          </div>
+          <div class="step-item step-success step-success-blue">
+            <div class="step-num success-num success-num-blue">✓</div>
+            <div class="step-body">
+              <div class="step-title">Click Publish</div>
+              <div class="step-desc">Hit the <strong>Publish</strong> button. Your blog goes live on the website
+                instantly.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== BEST PRACTICES ========== -->
+  <section class="best-practices" id="best-practices">
+    <div class="container">
+      <div class="section-label fade-in">BEST PRACTICES</div>
+      <h2 class="section-title fade-in">Tips for Great Results</h2>
+      <p class="section-subtitle fade-in">Follow these guidelines to publish high-quality, platform-ready blogs every
+        time.</p>
+      <div class="practices-grid fade-in">
+        <div class="practice-card">
+          <div class="practice-title">Use Clear Topics</div>
+          <div class="practice-desc">Be specific. "Machine Learning for Healthcare" works best.</div>
+        </div>
+        <div class="practice-card">
+          <div class="practice-title">Use Valid Links</div>
+          <div class="practice-desc">Ensure URLs are publicly accessible.</div>
+        </div>
+        <div class="practice-card">
+          <div class="practice-title">Review Drafts</div>
+          <div class="practice-desc">Check tone and data before going live.</div>
+        </div>
+        <div class="practice-card">
+          <div class="practice-title">Target Platforms</div>
+          <div class="practice-desc">Course Platform, Janmasethu, or Jobs.</div>
+        </div>
+        <div class="practice-card">
+          <div class="practice-title">Verification</div>
+          <div class="practice-desc">Always confirm your post is live.</div>
+        </div>
+        <div class="practice-card practice-card-accent">
+          <div class="practice-title">Ready?</div>
+          <div class="practice-desc">Start your publishing journey now.</div>
+          <a href="#hero" class="verify-link">Go to Start &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== WORKFLOW SUMMARY ========== -->
+  <section class="workflow-summary" id="workflow">
+    <div class="container">
+      <div class="section-label fade-in">WORKFLOW SUMMARY</div>
+      <h2 class="section-title fade-in">At a Glance</h2>
+      <div class="workflow-rows fade-in">
+
+        <div class="workflow-row">
+          <div class="workflow-label">Telegram Bot</div>
+          <div class="workflow-steps">
+            <div class="wf-step">Start</div>
+            <div class="wf-arrow">&rarr;</div>
+            <div class="wf-step">Platform</div>
+            <div class="wf-arrow">&rarr;</div>
+            <div class="wf-step">Input</div>
+            <div class="wf-arrow">&rarr;</div>
+            <div class="wf-step wf-step-publish-blue">Live</div>
+          </div>
+        </div>
+
+        <div class="workflow-row workflow-row-blue">
+          <div class="workflow-label">Website UI</div>
+          <div class="workflow-steps">
+            <div class="wf-step wf-step-blue">Platform</div>
+            <div class="wf-arrow wf-arrow-blue">&rarr;</div>
+            <div class="wf-step wf-step-blue">Input</div>
+            <div class="wf-arrow wf-arrow-blue">&rarr;</div>
+            <div class="wf-step wf-step-blue">Edit</div>
+            <div class="wf-arrow wf-arrow-blue">&rarr;</div>
+            <div class="wf-step wf-step-publish">Live</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== VERIFICATION ========== -->
+  <section class="verification" id="verification">
+    <div class="container">
+      <div class="verify-card fade-in">
+        <div class="verify-content">
+          <div class="verify-title">Verification</div>
+          <div class="verify-desc">
+            Check the blog on the website under the correct platform.
+          </div>
+        </div>
+        <a href="http://72.61.228.9:9010/" target="_blank" class="btn btn-primary" id="verify-btn">
+          Check &rarr;
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="footer-logo">BLOG SOP</div>
+        <div class="footer-copy">Internal Engine Guide</div>
+      </div>
+      <div class="footer-links">
+        <a href="http://72.61.228.9:9010/" target="_blank" class="footer-link">Web</a>
+        <a href="https://t.me/blogsottobon_bot" target="_blank" class="footer-link">Bot</a>
+        <span class="footer-version">V1.0</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
